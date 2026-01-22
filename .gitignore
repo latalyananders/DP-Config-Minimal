@@ -1,0 +1,12 @@
+ClusterConfigs/*
+ControlCenterData/ConfigArchivesInput/*
+ControlCenterData/ConfigArchivesOutput/*
+ControlCenterData/StableConfigs/*
+ControlCenterData/Temp/*
+ControlCenterData/Templates/*
+ControlCenterData/ApplyConfig/*
+License/*
+Logs/*
+Storage/*
+Temp/*
+Datareon.pfx
